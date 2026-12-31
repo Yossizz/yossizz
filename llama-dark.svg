@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="424" viewBox="0 0 720 424" role="img" aria-label="Terminal card for Yossi with an ASCII llama">
+<style>text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre;fill:#e6edf3}.m{fill:#8b949e}.k{fill:#7ee787}.a{fill:#e3b778}</style>
+<rect x=".5" y=".5" width="719" height="423" rx="8" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 36.5V8.5a8 8 0 0 1 8-8h703a8 8 0 0 1 8 8v28z" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="18.5" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="18.5" r="6" fill="#febc2e"/>
+<circle cx="62" cy="18.5" r="6" fill="#28c840"/>
+<text x="24" y="68" xml:space="preserve" class="m">$ ollama run llama</text>
+<text x="24" y="100" xml:space="preserve" class="a">            /\   /\</text>
+<text x="24" y="120" xml:space="preserve" class="a">            ||@@@||</text>
+<text x="24" y="140" xml:space="preserve" class="a">            |@@@@@|</text>
+<text x="24" y="160" xml:space="preserve" class="a">            | o o |</text>
+<text x="24" y="180" xml:space="preserve" class="a">            | (&quot;) |</text>
+<text x="24" y="200" xml:space="preserve" class="a">             \_w_/</text>
+<text x="24" y="220" xml:space="preserve" class="a">             |~ ~|</text>
+<text x="24" y="240" xml:space="preserve" class="a">             | ~ |</text>
+<text x="24" y="260" xml:space="preserve" class="a">             |~ ~|</text>
+<text x="24" y="280" xml:space="preserve" class="a">   _.~.~.~.~.| ~ |</text>
+<text x="24" y="300" xml:space="preserve" class="a"> @/  ~  ~  ~  ~ ~|</text>
+<text x="24" y="320" xml:space="preserve" class="a">  | ~  ~  ~  ~  ~|</text>
+<text x="24" y="340" xml:space="preserve" class="a">  |  ~  ~  ~  ~ /</text>
+<text x="24" y="360" xml:space="preserve" class="a">  \_.~.~.~.~.~_/</text>
+<text x="24" y="380" xml:space="preserve" class="a">   || ||   || ||</text>
+<text x="24" y="400" xml:space="preserve" class="a">   || ||   || ||</text>
+<text x="268" y="140" xml:space="preserve" class="k">yossi@github</text>
+<text x="268" y="160" xml:space="preserve" class="m">------------</text>
+<text x="268" y="184" xml:space="preserve" class="k">role</text>
+<text x="376" y="184" xml:space="preserve">senior DevOps manager</text>
+<text x="268" y="210" xml:space="preserve" class="k">code</text>
+<text x="376" y="210" xml:space="preserve">still writes it</text>
+<text x="268" y="236" xml:space="preserve" class="k">projects</text>
+<text x="376" y="236" xml:space="preserve">XMBar, Hebrew Date</text>
+<text x="268" y="262" xml:space="preserve" class="k">upstream</text>
+<text x="376" y="262" xml:space="preserve">Kubernetes NFS driver</text>
+<text x="268" y="288" xml:space="preserve" class="k">uptime</text>
+<text x="376" y="288" xml:space="preserve">on GitHub since 2015</text>
+<text x="268" y="314" xml:space="preserve" class="k">on call</text>
+<text x="376" y="314" xml:space="preserve">the llama</text>
+<text x="268" y="340" xml:space="preserve" class="k">gpu</text>
+<text x="376" y="340" xml:space="preserve">none, runs on grass</text>
+<text x="268" y="366" xml:space="preserve" class="k">status</text>
+<text x="376" y="366" xml:space="preserve">page acked, still chewing</text>
+</svg>
