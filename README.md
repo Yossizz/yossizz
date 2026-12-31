@@ -1,30 +1,7 @@
-### Hi there 👋
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Yossizz&theme=tokyonight">
-</p>
-<!--
-**Yossizz/yossizz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Yossi. I'm a senior DevOps manager, and I still write code.
 
-Here are some ideas to get you started:
+Most of what's here is stuff I made for myself. [XMBar](https://github.com/Yossizz/sony-menu-bar-app) controls Sony headphones from the Mac menu bar, so you don't need the phone app. [Hebrew Date](https://github.com/Yossizz/garmin-hebrew-date) puts the Hebrew date, Shabbat times and a compass to Jerusalem on a Garmin Descent G1.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also send fixes to the [Kubernetes NFS driver](https://github.com/kubernetes-csi/csi-driver-nfs/pulls?q=is%3Apr+author%3AYossizz). The first one merged stops restored snapshots from [losing their file owners](https://github.com/kubernetes-csi/csi-driver-nfs/pull/1357). Before that I did a lot of the CI for [MapColonies](https://github.com/MapColonies).
 
-
-
-
-## Recent Acitivty
-
-<!--START_SECTION:activity-->
-
-<!--END_SECTION:activity-->
-
-
-<!--![contrib](./profile-3d-contrib/profile-green-animate.svg)-->
+If something breaks in one of the apps, open an issue.
